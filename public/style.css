@@ -59,3 +59,21 @@ h1,h2{color:var(--navy)}
 @media(max-width:700px){.brand img{width:186px}.brand small{margin-left:46px;font-size:9px}}
 @media(max-width:480px){.metric .value{font-size:clamp(19px,5.5vw,26px)}.stat-trigger{gap:4px}.stat-trigger:after{display:none}.metric{padding:12px}}
 @media(max-width:350px){.metrics{grid-template-columns:1fr}}
+
+/* Reader feedback */
+.feedback-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:24px;align-items:start}
+#feedback-form{display:grid;gap:10px;padding:clamp(16px,3vw,32px)}
+#feedback-form label{font-weight:650;color:var(--navy)}
+#feedback-form input,#feedback-form select,#feedback-form textarea{width:100%;min-width:0;margin-bottom:8px}
+#feedback-form textarea{font:inherit;resize:vertical;border:1px solid #a8b8d0;padding:12px 14px;border-radius:7px;color:var(--ink)}
+#feedback-count{text-align:right;color:var(--muted);margin-top:-12px}
+#feedback-public{background:var(--bg);padding:14px;border-radius:8px;margin:0 0 6px;font-size:14px}
+#feedback-form button{background:var(--crimson);color:white;justify-self:start}
+#feedback-form button:hover{background:#a81130}
+#feedback-status:empty{display:none}
+#contact blockquote{margin:16px 0 0;color:var(--navy);border-left:3px solid var(--accent);padding-left:16px}
+header,footer{flex-wrap:wrap}
+header nav{max-width:100%}
+@media(max-width:1450px){header .date{display:none}}
+@media(max-width:1160px){header nav{width:100%}}
+@media(max-width:760px){.feedback-layout{grid-template-columns:1fr;gap:4px}}
