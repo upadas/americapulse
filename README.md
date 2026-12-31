@@ -1,6 +1,16 @@
-# AmericaPulse — Vercel migration, v0.2
+# AmericaPulse
 
-Free independent U.S. economic and consumer dashboard. This is a deployment-ready source package, not a verified production Vercel deployment.
+[**Explore the U.S. economy dashboard**](https://americapulse.vercel.app/?utm_source=github&utm_medium=referral&utm_campaign=readme)
+
+How does online spending compare with mall traffic? What do jobless claims tell us that planned layoffs cannot? AmericaPulse brings economic indicators, dated charts and original sources together in one free dashboard. No account is needed to explore it.
+
+- [Retail and malls](https://americapulse.vercel.app/?utm_source=github&utm_medium=referral&utm_campaign=readme#retail) compares online sales, visit estimates and individual property disclosures.
+- [Jobs and layoffs](https://americapulse.vercel.app/?utm_source=github&utm_medium=referral&utm_campaign=readme#labor) separates national labor data from employer notices.
+- [Household finances](https://americapulse.vercel.app/?utm_source=github&utm_medium=referral&utm_campaign=readme#household) covers spending, income and debt.
+
+Check the date and source on each chart. Coverage varies, and a published visit estimate is not a live count.
+
+[Request a feature or critique a chart](https://americapulse.vercel.app/#contact) · [Browse public feedback](https://github.com/upadas/americapulse/issues)
 
 ## Run locally
 
