@@ -77,3 +77,16 @@ header nav{max-width:100%}
 @media(max-width:1450px){header .date{display:none}}
 @media(max-width:1160px){header nav{width:100%}}
 @media(max-width:760px){.feedback-layout{grid-template-columns:1fr;gap:4px}}
+
+/* Store closures */
+#cl-bars{display:grid;gap:3px;max-height:410px;overflow:auto}
+.cl-state{display:grid;grid-template-columns:minmax(100px,20%) 1fr 68px;align-items:center;gap:12px;text-align:left;white-space:normal;padding:7px;color:var(--ink);font-size:14px}
+.cl-state span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.cl-track{display:flex;overflow:hidden;border-radius:4px;background:var(--bg);height:14px}
+.cl-Closed{background:#1756a6}
+.cl-Announced{background:#a4540a}
+.cl-pill{color:white;border-radius:5px;padding:4px 8px;font-size:13px;font-weight:650}
+#closures td{vertical-align:top}
+#closures table{min-width:710px}
+#closures .tools input{flex:1 1 210px}
+@media(max-width:1370px){header nav{width:100%}}

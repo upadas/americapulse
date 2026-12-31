@@ -1,0 +1,55 @@
+{
+  "reviewed": "2026-12-31",
+  "sources": {
+  "macys": [
+    "FinanceBuzz",
+    "https://financebuzz.com/news/macys-closes-stores-2"
+  ],
+  "hill": [
+    "MySA",
+    "https://www.mysanantonio.com/business/article/ikea-pottery-barn-closure-22560788.php"
+  ],
+  "tj": [
+    "Patch",
+    "https://patch.com/california/across-ca/popular-discount-retailer-closing-san-mateo-store-cutting-62-jobs"
+  ],
+  "saks": [
+    "Saks Global",
+    "https://filecache.investorroom.com/mr5ir_saksglobal/1237/Saks_Fifth_Avenue_and_Neiman_Marcus_Store_Portfolio-Remaining_Open.pdf#page=1"
+  ],
+  "rei": [
+    "REI",
+    "https://www.rei.com/stores/houston-baybrook"
+  ],
+  "fresh": [
+    "Citrus Heights Sentinel",
+    "https://citrusheightssentinel.com/2026/03/14/short-lived-amazon-fresh-store-shutters-in-citrus-heights/"
+  ]
+},
+  "rows": [
+    ["CA","Macy’s","La Mesa","Grossmont Center","Closed","2026 H1","macys","2026-12-31"],
+    ["CA","Macy’s","Tracy","West Valley Mall","Closed","2026 H1","macys","2026-12-31"],
+    ["GA","Macy’s","Tucker","Northlake Mall","Closed","2026-04-26","macys","2026-12-31"],
+    ["MD","Macy’s","Glen Burnie","Marley Station Mall","Closed","2026-04","macys","2026-12-31"],
+    ["MI","Macy’s","Grandville","RiverTown Crossings","Closed","2026-03","macys","2026-12-31"],
+    ["MN","Macy’s","St. Cloud","Crossroads Center","Closed","2026-03","macys","2026-12-31"],
+    ["NH","Macy’s","Newington","Mall at Fox Run","Closed","2026 H1","macys","2026-12-31"],
+    ["NJ","Macy’s","Livingston","Livingston Mall","Closed","2026 H1","macys","2026-12-31"],
+    ["NJ","Macy’s","Ramsey","Interstate Shopping Center","Closed","2026 H1","macys","2026-12-31"],
+    ["NY","Macy’s","Amherst","Boulevard Mall","Closed","2026 spring","macys","2026-12-31"],
+    ["NC","Macy’s","Raleigh","Triangle Town Center","Closed","2026-04-26","macys","2026-12-31"],
+    ["PA","Macy’s","Frazer Township","Pittsburgh Mills","Closed","2026-04-26","macys","2026-12-31"],
+    ["TX","Macy’s","Corpus Christi","La Palmera","Closed","2026-04","macys","2026-12-31"],
+    ["WA","Macy’s","Tukwila","Southcenter Pkwy · Furniture Clearance Center","Closed","2026 H1","macys","2026-12-31"],
+    ["TX","IKEA","San Marcos","San Mar Plaza","Closed","2026-11-01","hill","2026-12-31"],
+    ["TX","Johnson Furniture Company","New Braunfels","Downtown","Closed","2026-09","hill","2026-12-31"],
+    ["TX","Nash Bros. Stores","New Braunfels","Downtown","Closed","2026-01","hill","2026-12-31"],
+    ["TX","Pottery Barn","San Marcos","Premium Outlets","Announced","2027-01","hill","2026-12-31"],
+    ["TX","REI","Friendswood","Houston–Baybrook","Announced","2027-01-07","rei","2026-12-31"],
+    ["TX","Neiman Marcus","Plano","Willow Bend","Announced","2027-01","saks","2026-12-31"],
+    ["CA","T.J. Maxx","San Mateo","1850 S. Grant St.","Announced","By 2027-01-09","tj","2026-12-31"],
+    ["CA","T.J. Maxx","Tarzana","18700 Ventura Blvd.","Announced","Date not specified","tj","2026-12-31"],
+    ["MA","T.J. Maxx","Boston","Newbury Street","Closed","2026-01","tj","2026-12-31"],
+    ["CA","Amazon Fresh","Citrus Heights","Sunrise Village","Closed","2026-03","fresh","2026-12-31"]
+  ]
+}
