@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="100" viewBox="0 0 620 100">
+<title>AmericaPulse</title>
+<clipPath id="flag"><rect width="140" height="100" rx="16"/></clipPath>
+<g clip-path="url(#flag)">
+<rect width="140" height="100" fill="#d31735"/>
+<path fill="white" d="M0 16H140V28H0ZM0 72H140V84H0Z"/>
+<path fill="#062749" d="M0 0H57V43H0Z"/>
+<path fill="white" d="M29 6l4.3 11H45l-9.5 7.4L39 36l-10-7-10 7 3.5-11.6L13 17h11.7Z"/>
+<path d="M0 54H66L70 57 81 32 91 68 100 44 107 54H140" stroke="white" stroke-width="5.5" fill="none" stroke-linejoin="round"/>
+</g>
+<text x="151" y="76" textLength="465" lengthAdjust="spacingAndGlyphs" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="70" letter-spacing="-2.5" fill="#062749">America<tspan fill="#d31735">Pulse</tspan></text>
+</svg>
