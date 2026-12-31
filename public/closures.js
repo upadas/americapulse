@@ -24,7 +24,7 @@
       counts.get(r[0])[r[4]]++;
     }
     const closed=rows.filter(r=>r[4]==='Closed').length;
-    byId('total').textContent=rows.length+' locations · '+closed+' closed · '+(rows.length-closed)+' announced';
+    byId('total').textContent=rows.length+(rows.length===1?' location · ':' locations · ')+closed+' closed · '+(rows.length-closed)+' announced';
     byId('empty').hidden=rows.length>0;
     const bars=byId('bars'), body=byId('body');
     bars.replaceChildren();body.replaceChildren();
