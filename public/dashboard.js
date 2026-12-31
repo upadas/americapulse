@@ -21,7 +21,7 @@ const el=id=>document.getElementById(id);
 const names=['Monthly','Black Friday','Weekend','Growth'];
 const fmt=v=>v.toLocaleString('en-US',{maximumFractionDigits:3});
 const pct=v=>(v>0?'+':'')+v.toFixed(1)+'%';
-const tint=v=>v<0?'#b44630':'#08776a';
+const tint=v=>v<0?'#99420a':'#1756a6';
 function bars(labels,vs,units,detail){
  const hi=Math.max(0,...vs),lo=Math.min(0,...vs),range=hi-lo||1;
  return '<div class="bars">'+vs.map((v,i)=>{
@@ -75,7 +75,7 @@ function trend(){
  if(portfolio)el('portfolioChart').replaceChildren();
  panel(portfolio?el('portfolioChart'):host,title,sub,'<span style="color:'+(dir==='single'?'#355473':tint(dir==='up'?1:-1))+'">'+top+'</span>',labels,vs,units,detail,note);
  if(kind==='Growth'){const target=portfolio?el('portfolioChart'):host;const card=target.lastElementChild;card.querySelector('.track i').style.bottom='50%';const bb=card.querySelector('.track b');bb.style.height=Math.min(50,Math.abs(delta)*5)+'%';bb.style.bottom=(delta<0?50-Math.min(50,-delta*5):50)+'%'}
- if(dir==='single'){const bar=host.lastElementChild.querySelector('.track b');bar.style.height=vs[0]/600+'%';bar.style.background='#5377bd'}
+ if(dir==='single'){const bar=host.lastElementChild.querySelector('.track b');bar.style.height=vs[0]/600+'%';bar.style.background='#436bad'}
  }
  el('mallCount').textContent=count?count+' of 10 properties':'No properties match these filters.';
 }
@@ -146,7 +146,7 @@ function calendar(){
  for(const [start,end,name,city,st,n,type] of matches){
  const tr=body.insertRow();
  for(const v of [start+(end?' to '+end:''),name,city+', '+st,type])tr.insertCell().textContent=v;
- const td=tr.insertCell();td.textContent=(st==='WV'?'≈':'')+fmt(n);const bar=document.createElement('div');bar.style.cssText='height:6px;background:#5377bd;border-radius:4px;width:'+n/max*100+'%';td.append(bar);
+ const td=tr.insertCell();td.textContent=(st==='WV'?'≈':'')+fmt(n);const bar=document.createElement('div');bar.style.cssText='height:6px;background:#436bad;border-radius:4px;width:'+n/max*100+'%';td.append(bar);
  tr.insertCell().innerHTML=link(agency[st],st+' notice');
  }
  if(!matches.length){let c=body.insertRow().insertCell();c.colSpan=6;c.textContent=state==='TX'&&!texas.length?'Texas data unavailable in this snapshot. Use the Texas lookup below.':'No matching entries in this sample.'}

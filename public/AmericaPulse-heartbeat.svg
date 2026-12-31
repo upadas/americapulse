@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<title>AmericaPulse</title>
+<rect width="64" height="64" rx="11" fill="#062749"/>
+<path fill="white" d="M18 7l3.4 9.2H31l-7.8 6 3 9.3-8.2-5.8-8.2 5.8 3-9.3-7.8-6h9.6Z"/>
+<path d="M4 42H28L35 21 41 55 46 42H60" fill="none" stroke="#ff4050" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
