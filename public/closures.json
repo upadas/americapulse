@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-31",
+  "reviewed": "2027-01-01",
   "sources": {
   "macys": [
     "FinanceBuzz",
@@ -24,6 +24,26 @@
   "fresh": [
     "Citrus Heights Sentinel",
     "https://citrusheightssentinel.com/2026/03/14/short-lived-amazon-fresh-store-shutters-in-citrus-heights/"
+  ],
+  "tjca": [
+    "Los Angeles Times",
+    "https://www.latimes.com/business/story/2026-11-18/t-j-maxx-plans-to-close-two-california-stores"
+  ],
+  "tjil": [
+    "ABC7 Chicago via AOL",
+    "https://www.aol.com/articles/tj-maxx-close-state-street-190132000.html"
+  ],
+  "ufs": [
+    "UFS Outlet Center",
+    "https://www.ufsdeal.com/"
+  ],
+  "philly": [
+    "The Philadelphia Inquirer",
+    "https://www.inquirer.com/business/old-navy-gap-closing-philadelphia-franklin-20261215.html"
+  ],
+  "fred": [
+    "Fred Meyer via Washington Employment Security Department",
+    "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?download=1&file=fc7ad95b-75e7-4da8-b4b0-5e33aa9bf250.pdf#page=1"
   ]
 },
   "rows": [
@@ -44,12 +64,17 @@
     ["TX","IKEA","San Marcos","San Mar Plaza","Closed","2026-11-01","hill","2026-12-31"],
     ["TX","Johnson Furniture Company","New Braunfels","Downtown","Closed","2026-09","hill","2026-12-31"],
     ["TX","Nash Bros. Stores","New Braunfels","Downtown","Closed","2026-01","hill","2026-12-31"],
-    ["TX","Pottery Barn","San Marcos","Premium Outlets","Announced","2027-01","hill","2026-12-31"],
-    ["TX","REI","Friendswood","Houston–Baybrook","Announced","2027-01-07","rei","2026-12-31"],
-    ["TX","Neiman Marcus","Plano","Willow Bend","Announced","2027-01","saks","2026-12-31"],
-    ["CA","T.J. Maxx","San Mateo","1850 S. Grant St.","Announced","By 2027-01-09","tj","2026-12-31"],
-    ["CA","T.J. Maxx","Tarzana","18700 Ventura Blvd.","Announced","Date not specified","tj","2026-12-31"],
+    ["TX","Pottery Barn","San Marcos","Premium Outlets","Announced","2027-01","hill","2027-01-01"],
+    ["TX","REI","Friendswood","Houston–Baybrook","Announced","2027-01-07","rei","2027-01-01"],
+    ["TX","Neiman Marcus","Plano","Willow Bend","Announced","2027-01","saks","2027-01-01"],
+    ["CA","T.J. Maxx","San Mateo","1850 S. Grant St.","Announced","By 2027-01-09","tjca","2027-01-01"],
+    ["CA","T.J. Maxx","Tarzana","18700 Ventura Blvd.","Announced","By 2027-01-09","tjca","2027-01-01"],
     ["MA","T.J. Maxx","Boston","Newbury Street","Closed","2026-01","tj","2026-12-31"],
-    ["CA","Amazon Fresh","Citrus Heights","Sunrise Village","Closed","2026-03","fresh","2026-12-31"]
+    ["CA","Amazon Fresh","Citrus Heights","Sunrise Village","Closed","2026-03","fresh","2026-12-31"],
+    ["IL","T.J. Maxx","Chicago","11 N. State St.","Announced","By 2027-01-09","tjil","2027-01-01"],
+    ["IL","UFS Outlet Center","Peoria","8901 N. Knoxville Ave.","Announced","By end of January 2027 (earlier if sold out)","ufs","2027-01-01"],
+    ["PA","Old Navy","Philadelphia","Franklin Mall","Announced","2027-01","philly","2027-01-01"],
+    ["PA","Gap Factory","Philadelphia","Franklin Mall","Announced","2027-01","philly","2027-01-01"],
+    ["WA","Fred Meyer","Tacoma","James Center · 6901 South 19th Street","Announced","No earlier than 2027-01-31","fred","2027-01-01"]
   ]
 }
