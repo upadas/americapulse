@@ -1,5 +1,5 @@
 {
-  "reviewed": "2027-01-01",
+  "reviewed": "2027-01-02",
   "sources": {
   "macys": [
     "FinanceBuzz",
@@ -44,6 +44,22 @@
   "fred": [
     "Fred Meyer via Washington Employment Security Department",
     "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?download=1&file=fc7ad95b-75e7-4da8-b4b0-5e33aa9bf250.pdf#page=1"
+  ],
+  "gaoutlet": [
+    "WSB-TV",
+    "https://www.wsbtv.com/news/local/pottery-barn-store-closing-georgia-outlet-mall/35GOMEL4HVFV3HJPYOQLDLLTXY/"
+  ],
+  "cabelas": [
+    "First Alert 4",
+    "https://www.firstalert4.com/2026/12/15/cabelas-hazelwood-set-close-january/"
+  ],
+  "wards": [
+    "KPAX",
+    "https://www.kpax.com/news/western-montana-news/bob-wards-sporting-goods-closing-its-longtime-missoula-and-hamilton-stores-in-march-2027"
+  ],
+  "tec": [
+    "KOLN via KSNB",
+    "https://www.ksnblocal4.com/2026/12/28/southeast-nebraska-communitys-only-grocery-store-set-close-dec-31/?outputType=amp"
   ]
 },
   "rows": [
@@ -64,17 +80,22 @@
     ["TX","IKEA","San Marcos","San Mar Plaza","Closed","2026-11-01","hill","2026-12-31"],
     ["TX","Johnson Furniture Company","New Braunfels","Downtown","Closed","2026-09","hill","2026-12-31"],
     ["TX","Nash Bros. Stores","New Braunfels","Downtown","Closed","2026-01","hill","2026-12-31"],
-    ["TX","Pottery Barn","San Marcos","Premium Outlets","Announced","2027-01","hill","2027-01-01"],
-    ["TX","REI","Friendswood","Houston–Baybrook","Announced","2027-01-07","rei","2027-01-01"],
-    ["TX","Neiman Marcus","Plano","Willow Bend","Announced","2027-01","saks","2027-01-01"],
-    ["CA","T.J. Maxx","San Mateo","1850 S. Grant St.","Announced","By 2027-01-09","tjca","2027-01-01"],
-    ["CA","T.J. Maxx","Tarzana","18700 Ventura Blvd.","Announced","By 2027-01-09","tjca","2027-01-01"],
+    ["TX","Pottery Barn","San Marcos","Premium Outlets","Announced","2027-01","hill","2027-01-02"],
+    ["TX","REI","Friendswood","Houston–Baybrook","Announced","2027-01-07","rei","2027-01-02"],
+    ["TX","Neiman Marcus","Plano","Willow Bend","Announced","2027-01","saks","2027-01-02"],
+    ["CA","T.J. Maxx","San Mateo","1850 S. Grant St.","Announced","By 2027-01-09","tjca","2027-01-02"],
+    ["CA","T.J. Maxx","Tarzana","18700 Ventura Blvd.","Announced","By 2027-01-09","tjca","2027-01-02"],
     ["MA","T.J. Maxx","Boston","Newbury Street","Closed","2026-01","tj","2026-12-31"],
     ["CA","Amazon Fresh","Citrus Heights","Sunrise Village","Closed","2026-03","fresh","2026-12-31"],
-    ["IL","T.J. Maxx","Chicago","11 N. State St.","Announced","By 2027-01-09","tjil","2027-01-01"],
-    ["IL","UFS Outlet Center","Peoria","8901 N. Knoxville Ave.","Announced","By end of January 2027 (earlier if sold out)","ufs","2027-01-01"],
-    ["PA","Old Navy","Philadelphia","Franklin Mall","Announced","2027-01","philly","2027-01-01"],
-    ["PA","Gap Factory","Philadelphia","Franklin Mall","Announced","2027-01","philly","2027-01-01"],
-    ["WA","Fred Meyer","Tacoma","James Center · 6901 South 19th Street","Announced","No earlier than 2027-01-31","fred","2027-01-01"]
+    ["IL","T.J. Maxx","Chicago","11 N. State St.","Announced","By 2027-01-09","tjil","2027-01-02"],
+    ["IL","UFS Outlet Center","Peoria","8901 N. Knoxville Ave.","Announced","By end of January 2027 (earlier if sold out)","ufs","2027-01-02"],
+    ["PA","Old Navy","Philadelphia","Franklin Mall","Announced","2027-01","philly","2027-01-02"],
+    ["PA","Gap Factory","Philadelphia","Franklin Mall","Announced","2027-01","philly","2027-01-02"],
+    ["WA","Fred Meyer","Tacoma","James Center · 6901 South 19th Street","Announced","No earlier than 2027-01-31","fred","2027-01-02"],
+    ["GA","Pottery Barn","Dawsonville","North Georgia Premium Outlets","Announced","2027-01","gaoutlet","2027-01-02"],
+    ["MO","Cabela’s","Hazelwood","Former St. Louis Mills Mall","Announced","2027-01-03","cabelas","2027-01-02"],
+    ["MT","Bob Ward’s","Hamilton","1120 North First Street","Announced","2027-03-13 (tentative)","wards","2027-01-02"],
+    ["MT","Bob Ward’s","Missoula","3015 Paxson Street","Announced","2027-03-13 (tentative)","wards","2027-01-02"],
+    ["NE","Tecumseh Central Market","Tecumseh","381 Clay St.","Announced","2026-12-31","tec","2027-01-02"]
   ]
 }
